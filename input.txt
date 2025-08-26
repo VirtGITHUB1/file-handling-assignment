@@ -1,0 +1,5 @@
+Hello world!
+python is fun
+file handling is easy
+exception handling is powerful
+let's code!
